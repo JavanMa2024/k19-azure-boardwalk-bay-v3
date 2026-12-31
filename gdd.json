@@ -1,0 +1,385 @@
+{
+  "title": "碧海栈道狂飙",
+  "category": "kart",
+  "world_bible": "盛夏海湾上，三位海风赛手沿暖蜜木栈道飞驰，以空中特技和潮汐光门维持超频，争夺栈道冠军。",
+  "visual_identity": {
+    "palette_theme": "晴空碧海暖蜜柚木 / 珊瑚红象牙白 / 海青金浪花",
+    "lookdev_site": "bridge",
+    "default_mood": "day",
+    "ui_family_hint": "活力卡通",
+    "ui_layout_variant": "split_showcase"
+  },
+  "world_backdrop": {
+    "archetype": "coastal_reef_bay",
+    "horizon_silhouette": "360°由至少8座高低错落的圆润翠绿海岛、暖沙岬角、红白灯塔、白色风帆拱桥与远处礁石群组成不对称天际线；近处岛屿压低、远处岬角抬高，彻底消除笔直齐平海平线。",
+    "use_water_surface": true,
+    "lower_abyss_or_ground": "栈道下方为清澈薄荷绿至亮蔚蓝的浅滩礁湾，可见卡通焦散、圆润礁石、海草与木桩周围的白色泡沫环。"
+  },
+  "rail_and_edge_style": {
+    "archetype": "coastal_boardwalk_rail",
+    "curb_description": "路肩采用珊瑚红与象牙白交替的圆角木梁，旁配粗短航海木桩、白色缆绳与小型浮标；观海段导轨高度不超过0.32m，保持通透视野并避免高墙遮挡海景。",
+    "passage_feature": "设置约90m的透海弧形玻璃与白漆钢肋海景观潮长廊，玻璃顶棚和侧壁呈现海浪折射，入口与出口均为宽净空圆润拱门。"
+  },
+  "track_sections": [
+    {
+      "t_range": [
+        0.0,
+        0.12
+      ],
+      "zone_type": "grand_start_plaza",
+      "name": "晴湾起航栈道",
+      "left_rule": "clustered_settlement",
+      "right_rule": "open_vista",
+      "note": "左侧排列船屋、果汁亭与观赛棚，右侧完全敞开面向碧海；起跑区加宽并设置航海信号旗拱门。"
+    },
+    {
+      "t_range": [
+        0.12,
+        0.27
+      ],
+      "zone_type": "sail_bridge_interchange",
+      "name": "双帆跨海拱桥",
+      "left_rule": "bridge_cable_array",
+      "right_rule": "open_bay",
+      "note": "赛道升上白色双帆斜拉拱桥，左侧为密集钢索与帆形桥塔，右侧为开阔海湾和帆船远景。"
+    },
+    {
+      "t_range": [
+        0.27,
+        0.4
+      ],
+      "zone_type": "glass_tide_corridor",
+      "name": "透海观潮长廊",
+      "left_rule": "glass_rib_wall",
+      "right_rule": "glass_rib_wall",
+      "note": "约90m半封闭玻璃长廊，白漆钢肋形成连续节奏；出入口放宽，廊内保持明亮通透与海面折射。"
+    },
+    {
+      "t_range": [
+        0.4,
+        0.55
+      ],
+      "zone_type": "lighthouse_cape_bend",
+      "name": "红白灯塔岬角弯",
+      "left_rule": "landmark_fortress",
+      "right_rule": "open_vista",
+      "note": "左侧紧贴圆润红白灯塔与岬角堡，右侧为低矮通透导轨和深海远景，形成连续大半径漂移弯。"
+    },
+    {
+      "t_range": [
+        0.55,
+        0.68
+      ],
+      "zone_type": "windmill_workshop_dock",
+      "name": "海心风车工坊",
+      "left_rule": "workshop_cluster",
+      "right_rule": "open_vista",
+      "note": "左侧为风车水轮浮台、吊臂和船坞，右侧保留海面视野；赛道在机械平台之间收窄后重新展开。"
+    },
+    {
+      "t_range": [
+        0.68,
+        0.82
+      ],
+      "zone_type": "stunt_split_route",
+      "name": "跨海飞跃双线",
+      "left_rule": "high_stunt_route",
+      "right_rule": "low_drift_route",
+      "note": "左线为居中木跳台与高空潮汐光门，腾空可做360°特技并直取Lv.3；右线为较宽低位栈道，适合稳漂但会错过高台门。"
+    },
+    {
+      "t_range": [
+        0.82,
+        0.93
+      ],
+      "zone_type": "boardwalk_chicane",
+      "name": "珊瑚桩S弯",
+      "left_rule": "clustered_settlement",
+      "right_rule": "reef_shallows",
+      "note": "左侧由船屋和浮标形成密集节奏，右侧为可见焦散的浅礁湾；连续S弯用于维持漂移蓄能。"
+    },
+    {
+      "t_range": [
+        0.93,
+        1.0
+      ],
+      "zone_type": "finish_straight",
+      "name": "浪花冲线栈道",
+      "left_rule": "open_vista",
+      "right_rule": "clustered_settlement",
+      "note": "左侧面向灯塔与海湾，右侧为终点看台和补给亭；长直道设置最后一座主极性光门，便于保持超频冲线。"
+    }
+  ],
+  "art_direction": {
+    "style": "高饱和明快圆润3D卡通手办风。暖蜜柚木路面采用干净缎面PBR，roughness 0.50~0.72，仅保留柔和低频木板纹理；建筑、车辆、礁石与船具使用饱满圆角倒角。车身强调烤漆、拉丝金属、镀铬、缝线皮革和发光灯组的材质对比，水体使用清透薄荷绿至亮蔚蓝渐变、卡通波光、焦散和白色泡沫。",
+    "lighting": "盛夏上午晴空主光，暖白太阳从侧前方照射，阴影边缘柔和且带海青环境补光。阳光穿透海面形成流动焦散，木桩入水处带潮汐湿痕与白色泡沫环；空气透视保持清透，远处仅使用极淡海蓝雾化，不做灰暗体积雾。",
+    "palette": {
+      "primary": "#ff5d47",
+      "secondary": "#ffffff",
+      "accent": "#ffd026",
+      "sky": "#34a8ff",
+      "road": "#d99b52",
+      "ground": "#f5dc9b",
+      "water": "#18d8d0",
+      "terrain_high": "#5cc46b",
+      "curb_a": "#ff5d47",
+      "curb_b": "#ffffff"
+    }
+  },
+  "ui_direction": {
+    "theme": "以航海罗盘、贝壳徽章、浪花弧线和珊瑚色绳结为视觉语言，采用厚实圆角卡片、白色描边和轻微弹性动效；所有选择控件均为定制徽章、滑杆和图标按钮，禁止原生表单与下拉框。",
+    "menu_layout": "采用crafted_hero_cards与top_podium_arc：主菜单顶部以弧形领奖台排列3张车手英雄卡，中央展示可旋转3D车库与当前赛车，底部为定制模式、车辆和开赛按钮；选中卡片向上浮起并触发浪花描边。",
+    "hud_layout": "采用hud_esports_bottom_center：底部中央为罗盘速度表，左侧连接排名与圈数，右侧连接氮气槽和道具位；速度表外圈显示海青色OVERDRIVE Lv.1/2/3能量弧，小地图整合为罗盘上方的小型环岛图。腾空时屏幕中央弹出按SPACE炫技提示，暂停界面使用底部电影式宽条。"
+  },
+  "gameplay_loop": {
+    "core_decision": "玩家必须在高风险跳台、高空光门与低位稳漂路线间主动切线：跳台成功可获得特技着陆和Lv.3超频，失误则可能落水或损失速度；连续7秒未穿门或未做特技会降低1档超频。",
+    "drift_and_boost": "漂移蓄能阈值为0.65s、1.4s、2.4s，对应短喷0.6s极速+10%、中喷1.0s极速+16%、大喷1.5s极速+24%。起跑增压倍率为1.82。腾空高度>0.65m时按Space或E触发0.55s的bodyGroup 360°俯仰或侧滚，落地奖励0.65格氮气、1.35倍落地弹射加速1.1s，并显示空中特技+500。",
+    "items_and_skills": [
+      "浪花水炮：向前发射一枚卡通水球，命中后使目标旋转减速1.2s，并产生水花爆散。",
+      "海泡护盾：生成持续5s的透明海泡，抵挡一次攻击或落水冲击，破裂时推开附近对手。",
+      "顺风涡轮瓶：立即获得0.8s推进加速，并在2.5s内提高空中特技判定容错。",
+      "浮标陷阱：在后方投下红白浮标，触碰者失控0.9s；陷阱可通过漂移或护盾规避。"
+    ],
+    "rivals_and_difficulty": "共3名车手同场，玩家面对2名AI对手。海风难度下AI较少选择高台路线，穿门成功率约70%，特技触发率约45%，并会主动规避浮标；风暴难度下AI优先抢跳台和高空门，穿门成功率约90%，特技触发率约80%，会利用超频尾流与道具反制。AI仍保留可识别的转向误差和落地失误，避免全程脚本化。"
+  },
+  "tracks": [
+    {
+      "id": "track_1",
+      "name": "晴湾栈道环线",
+      "theme": "暖蜜柚木起跑栈道、双帆跨海拱桥、透海玻璃观潮长廊、红白灯塔岬角弯、海心风车工坊与跨海特技双线组成的阳光海湾赛道。",
+      "length_m": 1200,
+      "laps": 3,
+      "weather": "sun"
+    }
+  ],
+  "assets": {
+    "drivers": [
+      {
+        "id": "driver_1",
+        "name": "阿汐",
+        "trait": "乐观果断，擅长把握跳台腾空时机，失败后也会笑着立刻重来。",
+        "appearance": "明快Q弹头身比，晒成小麦色的圆脸配珊瑚粉短波波头，左侧别一枚象牙白贝壳发卡；穿晴空蓝连体赛车服，肩部有珊瑚红浪花拼色和白色滚边，搭配露指手套与珊瑚色高帮鞋，不戴护目镜。"
+      },
+      {
+        "id": "driver_2",
+        "name": "浪仔",
+        "trait": "机灵爱表现，热衷贴弯漂移和高难度侧滚，嘴快但反应更快。",
+        "appearance": "明快Q弹头身比，深蓝色刺猬短发从黄色反戴棒球帽下露出；穿芒果黄短款赛车夹克和海青色赛车裤，胸前有白色船锚徽章，配蓝白条纹护腕与黄色滑板鞋，不戴护目镜。"
+      },
+      {
+        "id": "driver_3",
+        "name": "珊珊",
+        "trait": "冷静细腻，擅长规划光门路线和维持Lv.3超频，关键时刻敢于冲高台。",
+        "appearance": "明快Q弹头身比，青绿色双麻花辫配白色耳麦，额前有珊瑚色发带；穿象牙白与薄荷绿拼接的赛车连体服，腰间系黄色救生腰包，配珊瑚红手套和白色短靴，不戴护目镜。"
+      }
+    ],
+    "karts": [
+      {
+        "id": "kart_body_1",
+        "name": "罗盘浪花号",
+        "handling": "均衡",
+        "tuning": {
+          "speed_mult": 1.0,
+          "acceleration_mult": 1.0,
+          "turn_mult": 1.0,
+          "air_control_mult": 1.0
+        },
+        "appearance": "经典复古敞篷小跑车与快艇融合轮廓：紧凑圆润长鼻、双圆大灯、镀铬横条格栅、弧形防滚架和暖蜜色游艇木纹船尾镶边。车身采用珊瑚红烤漆与象牙白腰线，座舱为奶油色缝线皮革，黄铜罗盘仪表位于中控，后部有粗壮镀铬双排气和迷你救生圈挂件。车身四角必须各有1个清晰深凹、向上拱起的半圆轮拱空位，装入独立宽胎后严丝合缝。"
+      },
+      {
+        "id": "kart_body_2",
+        "name": "海风飞梭",
+        "handling": "灵巧",
+        "tuning": {
+          "speed_mult": 0.97,
+          "acceleration_mult": 1.1,
+          "turn_mult": 1.16,
+          "air_control_mult": 1.12
+        },
+        "appearance": "短小精悍的流线运动敞篷小钢炮轮廓：俯冲式圆润车头、犀利狭长LED灯、简洁收腰车门和高耸立体大尾翼。车身采用海青烤漆与亮黄撞色潮牌涂装，尾部仍有暖蜜色木纹船尾镶边，座舱为白色缝线皮革，黄铜罗盘仪表嵌在方向盘中央；侧面带小型帆翼导流片，尾部配粗壮镀铬双排气。车身四角必须各有1个清晰深凹、向上拱起的半圆轮拱空位，装入独立宽胎后严丝合缝。"
+      },
+      {
+        "id": "kart_body_3",
+        "name": "双涡轮海鲨",
+        "handling": "极速",
+        "tuning": {
+          "speed_mult": 1.08,
+          "acceleration_mult": 0.9,
+          "turn_mult": 0.88,
+          "air_control_mult": 0.92
+        },
+        "appearance": "宽体肌肉双联涡轮敞篷跑车轮廓：饱满霸气的肌肉车头、宽大镀铬进气格栅、车尾双联巨型涡轮喷口、立体镀铬排气管和霸气尾翼。车身采用亮钴蓝烤漆与象牙白速度条纹，辅以亮黄描边，尾部带暖蜜色木纹船尾镶边，座舱为深海蓝缝线皮革，黄铜罗盘仪表位于双联表台中央。车身四角必须各有1个清晰深凹、向上拱起的半圆轮拱空位，装入独立宽胎后严丝合缝。"
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "landmark_1",
+        "name": "红白螺旋灯塔岬角堡",
+        "appearance": "位于岬角弯内侧的圆润大型灯塔，红白螺旋条纹塔身、象牙白观景环台、珊瑚红圆顶和黄色旋转灯室；底部连接圆润砂岩岬角堡、拱形门窗和小型码头。"
+      },
+      {
+        "id": "landmark_2",
+        "name": "双帆跨海拱桥",
+        "appearance": "横跨海湾的白色海洋风帆斜拉拱桥，两座帆形桥塔一高一低，弧形主梁配合白色钢索和珊瑚红节点；桥面两侧设置通透低矮导轨，桥下可通行卡通帆船。"
+      },
+      {
+        "id": "landmark_3",
+        "name": "海心风车水轮浮台工坊",
+        "appearance": "架设在浮台上的童趣机械工坊，包含巨型彩色风车、缓慢旋转的木质水轮、圆润吊臂、船坞滑轨和珊瑚红屋顶；风车叶片为象牙白与海青相间。"
+      }
+    ],
+    "prop_cast": {
+      "prop_building_1": "珊瑚红屋顶的架空船屋，暖蜜色木墙、象牙白圆角窗框、蓝色百叶窗和小型船坞平台。",
+      "prop_building_2": "双层潮汐钟楼，上层为黄铜大钟与风向标，下层为白色圆角基座和海青遮阳篷。",
+      "prop_start_arch": "航海信号桅杆式起跑拱门，左右为粗壮珊瑚红圆木立柱，顶部为象牙白弧形横梁和黄色罗盘徽章，中央保持完整宽净空。",
+      "prop_grandstand_1": "船帆遮阳观赛棚，采用象牙白张拉帆顶、珊瑚红阶梯座位和海青围栏。",
+      "prop_cottage_a": "冲浪板装饰的架空冲浪小屋，带蓝色百叶窗、珊瑚红遮阳篷和侧面滑板架。",
+      "prop_cottage_tall": "高挑潮汐观测钟楼，顶部为黄铜风向标和圆形海图仪。",
+      "prop_tunnel_portal": "透海玻璃长廊入口，白漆钢肋形成圆润拱门，顶部嵌海青潮汐灯带。",
+      "prop_bridge_arch": "白色帆形斜拉桥拱结构段，包含弧形钢梁、帆形塔柱、白色钢索和珊瑚红连接节点。",
+      "prop_dock_1": "带粗壮木桩的悬空码头栈道段，暖蜜色木板、白色缆绳和随浪轻摇的小艇。",
+      "prop_gazebo_1": "贝壳顶能量站，象牙白弧形顶棚配海青立柱，中央为黄色罗盘补给装置。",
+      "prop_ramp_1": "暖蜜色弧形木跳台，侧面有珊瑚红与白色箭头涂装，起跳端略微上翘并带黄色浪花灯。",
+      "prop_itembox_1": "悬浮旋转的海星礼盒，透明海青立方体外包金色海星边框，内部为发光珍珠。",
+      "prop_lamp_1": "珊瑚红单臂航海路灯柱，灯杆本身不发光，仅象牙白贝壳形灯头独立发光。",
+      "prop_bunting_arch": "跨路航海信号旗门架，以白色缆绳串联珊瑚红、海青、黄色几何信号旗，不使用木杆彩旗。",
+      "prop_chevron_sign": "浮标造型的立体双箭头弯道导视牌，红白浮标底座配黄色发光箭头。",
+      "prop_fence_1": "粗短航海木桩配白色缆绳的低矮护栏段，底部带珊瑚红或象牙白圆角路缘。",
+      "prop_tree_pine_1": "高挑圆润椰子树，弯曲暖棕树干、饱满翠绿羽状叶冠和少量椰果。",
+      "prop_tree_broad_1": "宽冠海杏仁树，圆润翠绿伞状树冠与浅色树干，适合形成近景遮阴。",
+      "prop_tree_blossom": "珊瑚红与黄色扶桑花丛，开有高饱和大花并点缀海青叶片。",
+      "prop_bush_1": "低矮海滨草与圆润多肉地被组合，带少量白色小花。",
+      "prop_rock_1": "圆润暖沙色礁石，表面干净无脏旧纹理，底部带白色潮线。",
+      "prop_cliff_slab": "阶梯状圆润砂岩岬角基座模块，带翠绿植被顶盖和浅色层理。",
+      "prop_balloon_1": "珊瑚红、象牙白与海青条纹的热气球，吊篮为暖蜜色藤编质感并带小帆旗。",
+      "prop_billboard_1": "冲浪板造型的彩绘广告牌，展示抽象海浪、太阳和赛事徽章，不使用真实品牌。",
+      "prop_banner_post": "系有海青三角帆旗的航海导视柱，顶部为黄色小罗盘。",
+      "prop_planter_1": "小船造型景观花箱，暖蜜色木壳内种植扶桑花与海滨草。",
+      "prop_stall_1": "椰汁补给亭，象牙白圆角柜台、珊瑚红遮阳篷和黄色椰子招牌。",
+      "prop_micro_scatter": "珊瑚红圆角路锥、海星、贝壳、小浮标和黄色皮球组成的微散件组合。",
+      "prop_vista_peak_1": "远景圆润翠绿海岛主峰，带暖沙色山脚、层叠树冠和不对称峰顶。",
+      "prop_skyline_tower_a": "中远景曲面珊瑚度假塔楼，采用弧形玻璃阳台、白色帆顶和海青灯带。",
+      "prop_vista_arch_far": "远景巨型白色帆形防波堤与拱桥建筑群剪影。",
+      "prop_vista_spire_1": "远景高耸红白灯塔与航海通信桅杆组合。"
+    }
+  },
+  "cartridge_id": "K19_azure_boardwalk_bay",
+  "code": "K19",
+  "tagline": "V10 主打 · 阳光卡通碧海海上木栈道（马车/跑跑手办风）· 跨湾飞跃与潮汐光门超频赛",
+  "art_style": {
+    "id": "S7_maritime_boardwalk",
+    "name": "海湖栈道 · 阳光卡通碧海度假（Stylized Cartoon Boardwalk）",
+    "three_material_rule": "Three.js 核心采用 V10 明快卡通滨海栈道 PBR：干净缎面暖蜜色木板路面（roughness 0.50~0.72，柔和低频木板纹理绝不脏糙）+ 饱满圆润倒角海港道具 + env_water_boardwalk_v10 清澈高饱和卡通波光/焦散/明快白浪泡沫水体着色器 + 蓬松卡通云海与 360° 明亮翠绿/暖沙色海岛岬角，彻底杜绝写实灰暗发闷感",
+    "concept_style_prompt": "高饱和明快圆润的 3D 卡通滨海度假与海上木栈道渲染（强对标《马里奥赛车 8：阳光海滩/碧波海湾》《跑跑卡丁车：漂移》与皮克斯《夏日友假期》手办级卡通质感）：饱满圆角倒角造型、明快暖蜜色手绘风柚木栈道板、鲜亮珊瑚红/象牙白/晴空蓝涂装航海木桩缆绳栏杆、清澈通透薄荷绿到亮蔚蓝渐变卡通波光海面、蓬松棉花糖积云与圆润彩色海岛灯塔，色彩清透欢快有玩具手办般的立体层次，严禁做成写实照片风、脏旧写实暗沉木石或灰暗写实大海！"
+  },
+  "vehicle_archetype": "圆润饱满卡通手办风敞篷快艇卡丁（高饱和象牙白/珊瑚红/海青烤漆配暖蜜色木纹船尾镶边、粗壮镀铬双排气与Q弹航海罗盘仪表）",
+  "gameplay_mode": {
+    "id": "M4_stunt_gates",
+    "name": "特技飞跃与极性光门超频赛",
+    "twist_rules": {
+      "stunt_key": "Space 栈道跳台空中360°特技翻转 + 落地海风喷射",
+      "gates": "海风潮汐光门叠加 Overdrive Lv.1~Lv.3（+18%极速 + 浪花流光尾迹）",
+      "win_condition": "3圈竞速，巧用跨海木跳台与潮汐光门维持Lv.3极速夺冠"
+    },
+    "air_trick": {
+      "trigger": "腾空高度>0.65m时按Space或E",
+      "animation": "bodyGroup执行0.55s的360°俯仰或侧滚，不影响车轮与落地姿态",
+      "reward": "+0.65格氮气、1.35x落地弹射加速1.1s、空中特技+500提示"
+    },
+    "overdrive": {
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "max_speed_bonus": 0.18,
+      "decay_time_s": 7,
+      "decay_rule": "连续7秒未穿门或未完成空中特技，平滑降低1档",
+      "gate_count_per_lap": 7,
+      "gate_mix": "5座主极性门与2座带前置居中起跳小斜坡的高台腾空门",
+      "main_gate_rule": "青色或金色主极性门穿越后立即+1档，并触发和弦音与镜头微推FOV",
+      "high_gate_rule": "飞跃穿过高台腾空门直接升至Lv.3并奖励整格氮气"
+    }
+  },
+  "handling_profile": {
+    "id": "light_stunt",
+    "name": "轻盈飞跃特技档",
+    "top_speed": 30.8,
+    "launch_mult": 1.82,
+    "grip": 13.5,
+    "drift_grip_mult": 0.52,
+    "base_yaw": 1.92,
+    "drift_tiers_s": [
+      0.65,
+      1.4,
+      2.4
+    ],
+    "cam_back": 6.0,
+    "cam_height": 3.1,
+    "cam_fov": 60,
+    "desc": "轻量化腾空抛物线与敏捷转向，落地加速衔接干脆，适合跳台飞跃与动态机关躲避赛"
+  },
+  "vfx_signature": {
+    "signature": "海青碧波+暖阳金浪花双联水汽尾喷、轮胎扬起晶莹扇形海浪水花、栈桥落地水雾激波环与潮汐光门折射光幕",
+    "colors": {
+      "primary": "#00d4e8",
+      "secondary": "#ffb703",
+      "accent": "#ffffff"
+    },
+    "skills": [
+      "vfx_mach_speedfx",
+      "vfx_nitro_flame",
+      "vfx_kart_headlights",
+      "vfx_water_boardwalk_spray",
+      "vfx_drift_sparks",
+      "vfx_projectile_cannon",
+      "vfx_boost_pad_ring",
+      "vfx_item_burst",
+      "vfx_shield_bubble"
+    ]
+  },
+  "audio_signature": {
+    "genre": "明快阳光海风拉丁吉他、钢鼓与活力冲浪摇滚电子配乐",
+    "menu_bpm": 112,
+    "race_bpm": 136,
+    "engine_timbre": "清亮水上快艇双涡轮排气轰鸣"
+  },
+  "ui_lock": {
+    "paradigm_id": "crafted_hero_cards",
+    "layout_id": "top_podium_arc",
+    "hud_archetype": "hud_esports_bottom_center",
+    "pause_archetype": "pause_bottom_cinematic_bar"
+  },
+  "staging_lock": {
+    "corridor_archetype": "S_waterfront_boardwalk",
+    "use_water_surface": true,
+    "skyline_mode": "coastal_reef_bay",
+    "mountain_ring_mode": "asymmetric_peaks",
+    "tunnel_style": "透海弧形玻璃与白漆钢肋海景观潮长廊",
+    "water_profile": {
+      "surface_kind": "ocean",
+      "water_level_y": -1.6,
+      "shallow_color": "#29ebd8",
+      "deep_color": "#0c74d4",
+      "foam_color": "#ffffff",
+      "wave_amp": 0.24,
+      "flow_speed": 1.15,
+      "caustics_strength": 0.52,
+      "piling_spacing_m": 10.5,
+      "piling_style": "stylized_chunky_timber_with_wet_tideband",
+      "boardwalk_deck_style": "stylized_honey_teak_cartoon_planks",
+      "horizon_islands_min": 8,
+      "floating_buoys_and_boats": true
+    }
+  },
+  "track_profile_version": 1,
+  "track_detail": {
+    "route": "卡通暖蜜柚木起跑栈道→碧海跨湾拱桥与观海玻璃廊→圆润红白灯塔岬角弯",
+    "animated_assets": "随浪轻摇卡通白帆小艇、童趣旋转风车水轮、红白航标浮标与灯塔扫光",
+    "lighting": "高饱和明快马车风阳光穿透薄荷青至亮蔚蓝海面投射流动焦散，入水圆木桩带潮汐湿痕与清晰卡通白浪泡沫环",
+    "choice": "起跳飞跃跨海木跳台空中360°特技直切高空潮汐光门叠Lv.3超频，或走低线稳漂护倍率",
+    "hud": "明快卡通航海罗盘与海青潮汐超频等级弧",
+    "effects": "海青金双联水汽喷焰、轮胎扬起卡通扇形白蓝水花、跳台落地水雾扩散环与潮汐光幕",
+    "sound": "木栈板轻快节奏震响、海浪拍岸、海鸥鸣叫与明快水上快艇双涡轮声"
+  }
+}

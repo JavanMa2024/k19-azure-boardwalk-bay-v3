@@ -1,0 +1,1303 @@
+{
+  "kart_body_1": {
+    "id": "kart_body_1",
+    "kind": "kart_body",
+    "source": "hunyuan_3d",
+    "file": "models/kart_body_1.glb",
+    "showcase_file": "models/showcase/kart_body_1.glb",
+    "showcase_triangles": 179999,
+    "bytes": 2581116,
+    "triangles": 31999,
+    "anchors": {
+      "bbox_min": [
+        -0.2795,
+        0.0002,
+        -0.4783
+      ],
+      "bbox_max": [
+        0.2721,
+        0.499,
+        0.6168
+      ],
+      "size": [
+        0.5515,
+        0.4989,
+        1.095
+      ],
+      "center": [
+        -0.0037,
+        0.2496,
+        0.0692
+      ],
+      "front_axle_z": 0.3539,
+      "rear_axle_z": -0.2374,
+      "track_half_width": 0.2647,
+      "wheel_radius": 0.1533,
+      "seat_z": 0.0254,
+      "seat_floor": 0.1099
+    },
+    "sha256": "5b2abd62851250662f29101d2479536a8fa726bf374814865fbcbc19f26b1d82"
+  },
+  "kart_body_3": {
+    "id": "kart_body_3",
+    "kind": "kart_body",
+    "source": "hunyuan_3d",
+    "file": "models/kart_body_3.glb",
+    "showcase_file": "models/showcase/kart_body_3.glb",
+    "showcase_triangles": 179999,
+    "bytes": 2391248,
+    "triangles": 31995,
+    "anchors": {
+      "bbox_min": [
+        -0.3107,
+        0,
+        -0.4584
+      ],
+      "bbox_max": [
+        0.316,
+        0.4169,
+        0.6176
+      ],
+      "size": [
+        0.6267,
+        0.4168,
+        1.076
+      ],
+      "center": [
+        0.0026,
+        0.2085,
+        0.0796
+      ],
+      "front_axle_z": 0.3593,
+      "rear_axle_z": -0.2217,
+      "track_half_width": 0.3008,
+      "wheel_radius": 0.1506,
+      "seat_z": 0.0366,
+      "seat_floor": 0.0917
+    },
+    "sha256": "3cad0a4f90d5d72731399a50785dbc1a7aa78788b400799c6499baddffd0dbbc"
+  },
+  "kart_body_2": {
+    "id": "kart_body_2",
+    "kind": "kart_body",
+    "source": "hunyuan_3d",
+    "file": "models/kart_body_2.glb",
+    "showcase_file": "models/showcase/kart_body_2.glb",
+    "showcase_triangles": 180000,
+    "bytes": 2622748,
+    "triangles": 31987,
+    "anchors": {
+      "bbox_min": [
+        -0.2803,
+        0.0003,
+        -0.5295
+      ],
+      "bbox_max": [
+        0.2817,
+        0.568,
+        0.5019
+      ],
+      "size": [
+        0.562,
+        0.5677,
+        1.0314
+      ],
+      "center": [
+        0.0007,
+        0.2841,
+        -0.0138
+      ],
+      "front_axle_z": 0.2544,
+      "rear_axle_z": -0.3026,
+      "track_half_width": 0.2698,
+      "wheel_radius": 0.159,
+      "seat_z": -0.055,
+      "seat_floor": 0.1252
+    },
+    "sha256": "0ddbd04f9561414a85d69b482f705cfd15924aa07e5571cba4f075773fbcedb4"
+  },
+  "wheel_1": {
+    "id": "wheel_1",
+    "kind": "wheel",
+    "source": "hunyuan_3d",
+    "file": "models/wheel_1.glb",
+    "showcase_file": "models/showcase/wheel_1.glb",
+    "showcase_triangles": 44999,
+    "bytes": 1211852,
+    "triangles": 7983,
+    "anchors": {
+      "bbox_min": [
+        -0.5759,
+        0.0005,
+        -0.2941
+      ],
+      "bbox_max": [
+        0.5764,
+        1.1512,
+        0.2425
+      ],
+      "size": [
+        1.1523,
+        1.1507,
+        0.5366
+      ],
+      "center": [
+        0.0002,
+        0.5758,
+        -0.0258
+      ],
+      "radius": 0.5761,
+      "thickness": 0.5366
+    },
+    "sha256": "95f87f7a2b5c641b383e60bb553144e3a92131dbdd427c63d2d437ea2a2889e8"
+  },
+  "landmark_2": {
+    "id": "landmark_2",
+    "kind": "landmark",
+    "source": "hunyuan_3d",
+    "file": "models/landmark_2.glb",
+    "bytes": 9754424,
+    "triangles": 150000,
+    "anchors": {
+      "bbox_min": [
+        -0.2086,
+        0,
+        -0.4926
+      ],
+      "bbox_max": [
+        0.1737,
+        0.5484,
+        0.5567
+      ],
+      "size": [
+        0.3823,
+        0.5483,
+        1.0493
+      ],
+      "center": [
+        -0.0174,
+        0.2742,
+        0.032
+      ]
+    },
+    "sha256": "680cc433c72d0c30f75afc9631d73044522ec2b7b1cbbdbb9a10d5af2216a84c"
+  },
+  "landmark_1": {
+    "id": "landmark_1",
+    "kind": "landmark",
+    "source": "hunyuan_3d",
+    "file": "models/landmark_1.glb",
+    "bytes": 10930556,
+    "triangles": 150000,
+    "anchors": {
+      "bbox_min": [
+        -0.4019,
+        -0.0002,
+        -0.3348
+      ],
+      "bbox_max": [
+        0.453,
+        0.6748,
+        0.4233
+      ],
+      "size": [
+        0.8549,
+        0.675,
+        0.7581
+      ],
+      "center": [
+        0.0255,
+        0.3373,
+        0.0442
+      ]
+    },
+    "sha256": "75ede3f778909c6778277918441218593d23d0796b9f4d55bf8c50d91ec8d0aa"
+  },
+  "landmark_3": {
+    "id": "landmark_3",
+    "kind": "landmark",
+    "source": "hunyuan_3d",
+    "file": "models/landmark_3.glb",
+    "bytes": 14404064,
+    "triangles": 150000,
+    "anchors": {
+      "bbox_min": [
+        -0.4323,
+        -0.0007,
+        -0.3232
+      ],
+      "bbox_max": [
+        0.3715,
+        0.6401,
+        0.398
+      ],
+      "size": [
+        0.8037,
+        0.6408,
+        0.7213
+      ],
+      "center": [
+        -0.0304,
+        0.3197,
+        0.0374
+      ]
+    },
+    "sha256": "1b22a16b304ccd6ac8d0ef46e5942bca92461c1e9b590d700c80d8b708201806"
+  },
+  "prop_building_1": {
+    "id": "prop_building_1",
+    "kind": "prop",
+    "name": "珊瑚红屋顶的架空船屋，暖蜜色木墙、象",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_building_1.glb",
+    "bytes": 2852552,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -4.8,
+        0,
+        -5.1081
+      ],
+      "bbox_max": [
+        4.8,
+        8.52,
+        5.1081
+      ],
+      "size": [
+        9.6,
+        8.52,
+        10.2162
+      ],
+      "center": [
+        0,
+        4.26,
+        0
+      ]
+    },
+    "sha256": "77044095df37d009401ef7bca0c6d0dbe6f3f848c352b608a680212ef785eb92"
+  },
+  "prop_building_2": {
+    "id": "prop_building_2",
+    "kind": "prop",
+    "name": "双层潮汐钟楼，上层为黄铜大钟与风向标",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_building_2.glb",
+    "bytes": 3247404,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -4.6,
+        0,
+        -4
+      ],
+      "bbox_max": [
+        4.6,
+        11.52,
+        4
+      ],
+      "size": [
+        9.2,
+        11.52,
+        8
+      ],
+      "center": [
+        0,
+        5.76,
+        0
+      ]
+    },
+    "sha256": "03208c11dd02bb378aed48ea07c8cc477e47e0d5a6e5560111b35b3e30b2dbdb"
+  },
+  "prop_start_arch": {
+    "id": "prop_start_arch",
+    "kind": "prop",
+    "name": "航海信号桅杆式起跑拱门，左右为粗壮珊",
+    "category": "track_hero",
+    "source": "blender_visual_minimax:script:start_arch",
+    "file": "models/prop_start_arch.glb",
+    "bytes": 3180004,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -9.2354,
+        0,
+        -1.6459
+      ],
+      "bbox_max": [
+        9.2354,
+        8.77,
+        1.6459
+      ],
+      "size": [
+        18.4709,
+        8.77,
+        3.2917
+      ],
+      "center": [
+        0,
+        4.385,
+        0
+      ]
+    },
+    "sha256": "937e49454c8ba4375f727a676bd33a1010d5366a4e50d80f3477b0f61d8f48e9"
+  },
+  "prop_grandstand_1": {
+    "id": "prop_grandstand_1",
+    "kind": "prop",
+    "name": "船帆遮阳观赛棚，采用象牙白张拉帆顶、",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_grandstand_1.glb",
+    "bytes": 2996872,
+    "triangles": 13084,
+    "anchors": {
+      "bbox_min": [
+        -3.8,
+        0,
+        -3.3
+      ],
+      "bbox_max": [
+        3.8,
+        5.21,
+        3.3
+      ],
+      "size": [
+        7.6,
+        5.21,
+        6.6
+      ],
+      "center": [
+        0,
+        2.605,
+        0
+      ]
+    },
+    "sha256": "83dd1804f8386c5449b264eda5b8be81213d7a4b9c2d712c9a293a88e432f21e"
+  },
+  "prop_cottage_a": {
+    "id": "prop_cottage_a",
+    "kind": "prop",
+    "name": "冲浪板装饰的架空冲浪小屋，带蓝色百叶",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_cottage_a.glb",
+    "bytes": 3048804,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -3.8,
+        0,
+        -3.3063
+      ],
+      "bbox_max": [
+        3.8,
+        6.4001,
+        3.3063
+      ],
+      "size": [
+        7.6,
+        6.4001,
+        6.6125
+      ],
+      "center": [
+        0,
+        3.2001,
+        0
+      ]
+    },
+    "sha256": "e4df89367941714a7dc1afb15d6af425fb2de6f044495c7c76b0035db7854f7a"
+  },
+  "prop_cottage_tall": {
+    "id": "prop_cottage_tall",
+    "kind": "prop",
+    "name": "高挑潮汐观测钟楼，顶部为黄铜风向标和",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_cottage_tall.glb",
+    "bytes": 2979884,
+    "triangles": 15920,
+    "anchors": {
+      "bbox_min": [
+        -5.0329,
+        0,
+        -4.563
+      ],
+      "bbox_max": [
+        5.0329,
+        12.5678,
+        4.563
+      ],
+      "size": [
+        10.0658,
+        12.5678,
+        9.1261
+      ],
+      "center": [
+        0,
+        6.2839,
+        0
+      ]
+    },
+    "sha256": "1f69eedce71da92329ef91f023d71bc3d42e3907869352e0101f90cb1618cb59"
+  },
+  "prop_tunnel_portal": {
+    "id": "prop_tunnel_portal",
+    "kind": "prop",
+    "name": "透海玻璃长廊入口，白漆钢肋形成圆润拱",
+    "category": "track_hero",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tunnel_portal.glb",
+    "bytes": 1797708,
+    "triangles": 5256,
+    "anchors": {
+      "bbox_min": [
+        -8.3,
+        0,
+        -3.7
+      ],
+      "bbox_max": [
+        8.3,
+        8.4,
+        3.7
+      ],
+      "size": [
+        16.6,
+        8.4,
+        7.4
+      ],
+      "center": [
+        0,
+        4.2,
+        0
+      ]
+    },
+    "sha256": "e408aa4e7c6b703fe307be8913de8eed1b533cbc920a9b2b6cc3425a08e68e48"
+  },
+  "prop_bridge_arch": {
+    "id": "prop_bridge_arch",
+    "kind": "prop",
+    "name": "白色帆形斜拉桥拱结构段，包含弧形钢梁",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_bridge_arch.glb",
+    "bytes": 2744348,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -6.3,
+        -0.0003,
+        -2.9
+      ],
+      "bbox_max": [
+        6.3,
+        8.2956,
+        2.9
+      ],
+      "size": [
+        12.5999,
+        8.2959,
+        5.7999
+      ],
+      "center": [
+        0,
+        4.1476,
+        0
+      ]
+    },
+    "sha256": "648fd9a779d14c302f377cb8debd55ecc5c10540aa1f5cade6db2836687d66da"
+  },
+  "prop_dock_1": {
+    "id": "prop_dock_1",
+    "kind": "prop",
+    "name": "带粗壮木桩的悬空码头栈道段，暖蜜色木",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_dock_1.glb",
+    "bytes": 3156020,
+    "triangles": 14480,
+    "anchors": {
+      "bbox_min": [
+        -4.1,
+        0,
+        -3.3
+      ],
+      "bbox_max": [
+        4.1,
+        3.009,
+        3.3
+      ],
+      "size": [
+        8.2,
+        3.009,
+        6.6
+      ],
+      "center": [
+        0,
+        1.5045,
+        0
+      ]
+    },
+    "sha256": "b2c8069afc4c6b44ef947541dc3e1320a500cc770d983b167232a5f0be10f0ef"
+  },
+  "prop_gazebo_1": {
+    "id": "prop_gazebo_1",
+    "kind": "prop",
+    "name": "贝壳顶能量站，象牙白弧形顶棚配海青立",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_gazebo_1.glb",
+    "bytes": 2939984,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -2.8598,
+        0,
+        -2.8598
+      ],
+      "bbox_max": [
+        2.8598,
+        5.6,
+        2.8598
+      ],
+      "size": [
+        5.7195,
+        5.6,
+        5.7195
+      ],
+      "center": [
+        0,
+        2.8,
+        0
+      ]
+    },
+    "sha256": "96b83f63a6806be4f4e410eb3ae311f07259e21b86df4e9e5b6351fe0624464c"
+  },
+  "prop_ramp_1": {
+    "id": "prop_ramp_1",
+    "kind": "prop",
+    "name": "暖蜜色弧形木跳台，侧面有珊瑚红与白色",
+    "category": "track_func",
+    "source": "blender_visual_minimax:script:curved_ramp",
+    "file": "models/prop_ramp_1.glb",
+    "bytes": 2864888,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -2.075,
+        0,
+        -3.375
+      ],
+      "bbox_max": [
+        2.075,
+        2.999,
+        3.375
+      ],
+      "size": [
+        4.15,
+        2.999,
+        6.75
+      ],
+      "center": [
+        0,
+        1.4995,
+        0
+      ]
+    },
+    "sha256": "93b7fa12181a11fe948fe597294dd7929cc1bff13eff2f6b42fbb22487518a2e"
+  },
+  "prop_itembox_1": {
+    "id": "prop_itembox_1",
+    "kind": "prop",
+    "name": "悬浮旋转的海星礼盒，透明海青立方体外",
+    "category": "track_func",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_itembox_1.glb",
+    "bytes": 2148264,
+    "triangles": 8316,
+    "anchors": {
+      "bbox_min": [
+        -0.637,
+        0,
+        -0.6435
+      ],
+      "bbox_max": [
+        0.637,
+        1.297,
+        0.637
+      ],
+      "size": [
+        1.274,
+        1.297,
+        1.2805
+      ],
+      "center": [
+        0,
+        0.6485,
+        -0.0033
+      ]
+    },
+    "sha256": "4fe424f70dd57871ffdd127523f973a10e161ae15af9df10e1d33b2dc7a7d9fa"
+  },
+  "prop_lamp_1": {
+    "id": "prop_lamp_1",
+    "kind": "prop",
+    "name": "珊瑚红单臂航海路灯柱，灯杆本身不发光",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_lamp_1.glb",
+    "bytes": 3085120,
+    "triangles": 8688,
+    "anchors": {
+      "bbox_min": [
+        -0.79,
+        0,
+        -0.79
+      ],
+      "bbox_max": [
+        0.79,
+        4.775,
+        0.79
+      ],
+      "size": [
+        1.58,
+        4.775,
+        1.58
+      ],
+      "center": [
+        0,
+        2.3875,
+        0
+      ]
+    },
+    "sha256": "187de4f141f5a8d27642912ff005c4b4e9d0cf4329f1a0a287db9a60f4a72811"
+  },
+  "prop_bunting_arch": {
+    "id": "prop_bunting_arch",
+    "kind": "prop",
+    "name": "跨路航海信号旗门架，以白色缆绳串联珊",
+    "category": "track_func",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_bunting_arch.glb",
+    "bytes": 3553536,
+    "triangles": 6904,
+    "anchors": {
+      "bbox_min": [
+        -5.58,
+        0,
+        -0.815
+      ],
+      "bbox_max": [
+        5.58,
+        6.34,
+        0.815
+      ],
+      "size": [
+        11.16,
+        6.34,
+        1.63
+      ],
+      "center": [
+        0,
+        3.17,
+        0
+      ]
+    },
+    "sha256": "883eaf6830f14cce79390dd3cf508b86eb9bfc567696da35083d9365101c54e2"
+  },
+  "prop_chevron_sign": {
+    "id": "prop_chevron_sign",
+    "kind": "prop",
+    "name": "浮标造型的立体双箭头弯道导视牌，红白",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_chevron_sign.glb",
+    "bytes": 3132988,
+    "triangles": 8456,
+    "anchors": {
+      "bbox_min": [
+        -0.9573,
+        0,
+        -0.66
+      ],
+      "bbox_max": [
+        0.9573,
+        2.803,
+        0.66
+      ],
+      "size": [
+        1.9146,
+        2.803,
+        1.32
+      ],
+      "center": [
+        0,
+        1.4015,
+        0
+      ]
+    },
+    "sha256": "333f8db29cffddb2f8b8d0b5f6053e401bba3c4b2ba1dc5b4a3d5a08e9abfd46"
+  },
+  "prop_fence_1": {
+    "id": "prop_fence_1",
+    "kind": "prop",
+    "name": "粗短航海木桩配白色缆绳的低矮护栏段，",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_fence_1.glb",
+    "bytes": 2940120,
+    "triangles": 6668,
+    "anchors": {
+      "bbox_min": [
+        -0.86,
+        0,
+        -0.23
+      ],
+      "bbox_max": [
+        0.86,
+        1.2,
+        0.23
+      ],
+      "size": [
+        1.72,
+        1.2,
+        0.46
+      ],
+      "center": [
+        0,
+        0.6,
+        0
+      ]
+    },
+    "sha256": "e2db9cf3157685f78c269929b2894387875bf5a91617b7d94a6a6427013624f1"
+  },
+  "prop_tree_pine_1": {
+    "id": "prop_tree_pine_1",
+    "kind": "prop",
+    "name": "高挑圆润椰子树，弯曲暖棕树干、饱满翠",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tree_pine_1.glb",
+    "bytes": 2708788,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -2.9449,
+        0,
+        -2.7324
+      ],
+      "bbox_max": [
+        2.9449,
+        7.7704,
+        2.7324
+      ],
+      "size": [
+        5.8898,
+        7.7704,
+        5.4647
+      ],
+      "center": [
+        0,
+        3.8852,
+        0
+      ]
+    },
+    "sha256": "5d49707c1234cdc5cab66cdd8d8ab995a2a067a4fcbcf1050c1ae957b4dbf39f"
+  },
+  "prop_tree_broad_1": {
+    "id": "prop_tree_broad_1",
+    "kind": "prop",
+    "name": "宽冠海杏仁树，圆润翠绿伞状树冠与浅色",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tree_broad_1.glb",
+    "bytes": 2982916,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -3.6662,
+        0,
+        -2.2808
+      ],
+      "bbox_max": [
+        3.6662,
+        6.5383,
+        2.2808
+      ],
+      "size": [
+        7.3324,
+        6.5383,
+        4.5617
+      ],
+      "center": [
+        0,
+        3.2692,
+        0
+      ]
+    },
+    "sha256": "85330b3c53fb3f9aa0d87432497ca12e33af2cf4a742cd57c14f37b4b23e98e2"
+  },
+  "prop_tree_blossom": {
+    "id": "prop_tree_blossom",
+    "kind": "prop",
+    "name": "珊瑚红与黄色扶桑花丛，开有高饱和大花",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tree_blossom.glb",
+    "bytes": 3344108,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -3.9,
+        0,
+        -3.0762
+      ],
+      "bbox_max": [
+        3.9,
+        6.0336,
+        3.0779
+      ],
+      "size": [
+        7.8,
+        6.0336,
+        6.1541
+      ],
+      "center": [
+        0,
+        3.0168,
+        0.0008
+      ]
+    },
+    "sha256": "95e585f6849d6e6e6fe00846ff2cdba8721819f1f6882d9f0a8a32d0519d3dec"
+  },
+  "prop_bush_1": {
+    "id": "prop_bush_1",
+    "kind": "prop",
+    "name": "低矮海滨草与圆润多肉地被组合，带少量",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_bush_1.glb",
+    "bytes": 3236944,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -2.05,
+        0,
+        -1.3
+      ],
+      "bbox_max": [
+        2.05,
+        1.79,
+        1.3
+      ],
+      "size": [
+        4.1,
+        1.79,
+        2.6
+      ],
+      "center": [
+        0,
+        0.895,
+        0
+      ]
+    },
+    "sha256": "879674a6f6d1862a7925d90f6b8ef5a50318befdb17d00dcd67a0a95bc8d6be5"
+  },
+  "prop_rock_1": {
+    "id": "prop_rock_1",
+    "kind": "prop",
+    "name": "圆润暖沙色礁石，表面干净无脏旧纹理，",
+    "category": "nature",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_rock_1.glb",
+    "bytes": 2626284,
+    "triangles": 2860,
+    "anchors": {
+      "bbox_min": [
+        -3.6276,
+        0,
+        -2.4852
+      ],
+      "bbox_max": [
+        3.6276,
+        3.4168,
+        2.4852
+      ],
+      "size": [
+        7.2552,
+        3.4168,
+        4.9703
+      ],
+      "center": [
+        0,
+        1.7084,
+        0
+      ]
+    },
+    "sha256": "673e04f43b749617417d51bfba5b5984e9680c4218b9773bdb733772f0ec05d8"
+  },
+  "prop_cliff_slab": {
+    "id": "prop_cliff_slab",
+    "kind": "prop",
+    "name": "阶梯状圆润砂岩岬角基座模块，带翠绿植",
+    "category": "nature",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_cliff_slab.glb",
+    "bytes": 3272704,
+    "triangles": 9500,
+    "anchors": {
+      "bbox_min": [
+        -6.244,
+        0,
+        -4.6153
+      ],
+      "bbox_max": [
+        6.2415,
+        5.2825,
+        4.6161
+      ],
+      "size": [
+        12.4856,
+        5.2825,
+        9.2314
+      ],
+      "center": [
+        -0.0012,
+        2.6413,
+        0.0004
+      ]
+    },
+    "sha256": "aee5ef6ed2d1f49ea6fb220dff3a4487a5e8512c9ae8481022fe1b9ba0cd05ff"
+  },
+  "prop_balloon_1": {
+    "id": "prop_balloon_1",
+    "kind": "prop",
+    "name": "珊瑚红、象牙白与海青条纹的热气球，吊",
+    "category": "sky_accent",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_balloon_1.glb",
+    "bytes": 2684504,
+    "triangles": 10000,
+    "anchors": {
+      "bbox_min": [
+        -3.1676,
+        0,
+        -3.1676
+      ],
+      "bbox_max": [
+        3.1676,
+        9.4315,
+        3.1676
+      ],
+      "size": [
+        6.3352,
+        9.4315,
+        6.3352
+      ],
+      "center": [
+        0,
+        4.7158,
+        0
+      ]
+    },
+    "sha256": "9135ca65bab22a1d103551741391b632a3bdf1acef8a837f7b44a23d42f5cf6d"
+  },
+  "prop_billboard_1": {
+    "id": "prop_billboard_1",
+    "kind": "prop",
+    "name": "冲浪板造型的彩绘广告牌，展示抽象海浪",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_billboard_1.glb",
+    "bytes": 2833296,
+    "triangles": 8412,
+    "anchors": {
+      "bbox_min": [
+        -1.7,
+        0,
+        -0.5
+      ],
+      "bbox_max": [
+        1.7,
+        4.1525,
+        0.5
+      ],
+      "size": [
+        3.4,
+        4.1525,
+        1
+      ],
+      "center": [
+        0,
+        2.0763,
+        0
+      ]
+    },
+    "sha256": "c95f88e9f659e6e6226e435bb0e355f75ba699b28e3e16788abca68b889ec716"
+  },
+  "prop_banner_post": {
+    "id": "prop_banner_post",
+    "kind": "prop",
+    "name": "系有海青三角帆旗的航海导视柱，顶部为",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_banner_post.glb",
+    "bytes": 3012916,
+    "triangles": 8500,
+    "anchors": {
+      "bbox_min": [
+        -1.5125,
+        0,
+        -0.7879
+      ],
+      "bbox_max": [
+        1.5125,
+        5.04,
+        0.7879
+      ],
+      "size": [
+        3.0251,
+        5.04,
+        1.5757
+      ],
+      "center": [
+        0,
+        2.52,
+        0
+      ]
+    },
+    "sha256": "840cf0b77d5df00eadc36c52bcb72d510ebd5f100b397c9bd4790b886faaa4a9"
+  },
+  "prop_planter_1": {
+    "id": "prop_planter_1",
+    "kind": "prop",
+    "name": "小船造型景观花箱，暖蜜色木壳内种植扶",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_planter_1.glb",
+    "bytes": 2300100,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -2.4654,
+        -0.0003,
+        -0.9866
+      ],
+      "bbox_max": [
+        2.4654,
+        3.415,
+        0.9864
+      ],
+      "size": [
+        4.9308,
+        3.4153,
+        1.973
+      ],
+      "center": [
+        0,
+        1.7073,
+        -0.0001
+      ]
+    },
+    "sha256": "1f3f55ceb40d95fcc8ecaa65c7185ceab6e56647dd656eb425370f9de52f0dc8"
+  },
+  "prop_stall_1": {
+    "id": "prop_stall_1",
+    "kind": "prop",
+    "name": "椰汁补给亭，象牙白圆角柜台、珊瑚红遮",
+    "category": "decor",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_stall_1.glb",
+    "bytes": 2982356,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -2.157,
+        0,
+        -1.2434
+      ],
+      "bbox_max": [
+        2.157,
+        3.8965,
+        1.2434
+      ],
+      "size": [
+        4.314,
+        3.8965,
+        2.4868
+      ],
+      "center": [
+        0,
+        1.9483,
+        0
+      ]
+    },
+    "sha256": "e29e5b11906df2270fd62680599be8f90b90ce5cbef0f6f39df0a0ecd09c559e"
+  },
+  "prop_micro_scatter": {
+    "id": "prop_micro_scatter",
+    "kind": "prop",
+    "name": "珊瑚红圆角路锥、海星、贝壳、小浮标和",
+    "category": "decor",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_micro_scatter.glb",
+    "bytes": 3017188,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -1.1521,
+        0,
+        -0.73
+      ],
+      "bbox_max": [
+        1.1521,
+        1.1165,
+        0.73
+      ],
+      "size": [
+        2.3041,
+        1.1165,
+        1.46
+      ],
+      "center": [
+        0,
+        0.5583,
+        0
+      ]
+    },
+    "sha256": "60c77608b48239437add3fb0f70e6f711af078f7cc6c6472173aecc00ed381f4"
+  },
+  "prop_vista_peak_1": {
+    "id": "prop_vista_peak_1",
+    "kind": "prop",
+    "name": "远景圆润翠绿海岛主峰，带暖沙色山脚、",
+    "category": "vista_terrain",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_vista_peak_1.glb",
+    "bytes": 3719892,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -29.3469,
+        -0.0009,
+        -24.0291
+      ],
+      "bbox_max": [
+        29.3469,
+        47.56,
+        24.0291
+      ],
+      "size": [
+        58.6938,
+        47.5609,
+        48.0582
+      ],
+      "center": [
+        0,
+        23.7795,
+        0
+      ]
+    },
+    "sha256": "c67e7b26a2193376981c86239077851a0059b45ecf1927ddf0a81345606895da"
+  },
+  "prop_skyline_tower_a": {
+    "id": "prop_skyline_tower_a",
+    "kind": "prop",
+    "name": "中远景曲面珊瑚度假塔楼，采用弧形玻璃",
+    "category": "vista_arch",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_skyline_tower_a.glb",
+    "bytes": 12628648,
+    "triangles": 17732,
+    "anchors": {
+      "bbox_min": [
+        -30,
+        0,
+        -32.5
+      ],
+      "bbox_max": [
+        30,
+        68.001,
+        32.5
+      ],
+      "size": [
+        60,
+        68.001,
+        65
+      ],
+      "center": [
+        0,
+        34.0005,
+        0
+      ]
+    },
+    "sha256": "20b29219ddead910673114836989277d3253f422ecf3242fc8f39b88c90cc242"
+  },
+  "prop_vista_arch_far": {
+    "id": "prop_vista_arch_far",
+    "kind": "prop",
+    "name": "远景巨型白色帆形防波堤与拱桥建筑群剪",
+    "category": "vista_arch",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_vista_arch_far.glb",
+    "bytes": 2860848,
+    "triangles": 14084,
+    "anchors": {
+      "bbox_min": [
+        -27.6716,
+        0,
+        -21.5772
+      ],
+      "bbox_max": [
+        27.6716,
+        38.6176,
+        21.5772
+      ],
+      "size": [
+        55.3431,
+        38.6176,
+        43.1544
+      ],
+      "center": [
+        0,
+        19.3088,
+        0
+      ]
+    },
+    "sha256": "d3c884f3cc7af655ac6d41254c24b0592f90a4892d48e7f3bdcb1bc87c2fd5ed"
+  },
+  "prop_vista_spire_1": {
+    "id": "prop_vista_spire_1",
+    "kind": "prop",
+    "name": "远景高耸红白灯塔与航海通信桅杆组合。",
+    "category": "vista_arch",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_vista_spire_1.glb",
+    "bytes": 3325740,
+    "triangles": 16030,
+    "anchors": {
+      "bbox_min": [
+        -15.5,
+        0,
+        -11.5
+      ],
+      "bbox_max": [
+        15.5,
+        46,
+        11.5
+      ],
+      "size": [
+        31,
+        46,
+        23
+      ],
+      "center": [
+        0,
+        23,
+        0
+      ]
+    },
+    "sha256": "3caf9063b77704950b958769919e84c81b6e0035087443b1f2eb4551469819a0"
+  }
+}

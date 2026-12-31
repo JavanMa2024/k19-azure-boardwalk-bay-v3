@@ -1,0 +1,192 @@
+{
+  "mood_summary": "把实机做成 master.png 的可玩实时版：盛夏上午暖白主光从侧前方照亮暖蜜柚木栈道，海青环境光托起柔和阴影；画面以高饱和晴空、薄荷绿至亮蔚蓝的通透水体、圆润红白航海设施和少量成簇海湾聚落为核心。栈道约70%凌空于动态水面，护栏保持低矮通透，远景用双帆拱桥、红白灯塔、风车工坊及至少8座高低错落岛礁打破海平线；所有观景侧32m内不放高物，以开阔海面、流动焦散、泡沫环和巨大地标形成速度感，禁止灰盒式均铺堆景。",
+  "atmosphere": {
+    "skyZenith": "#1f8fe8",
+    "skyMid": "#49b7ff",
+    "skyHorizon": "#cfeeff",
+    "sunColor": "#fff1d6",
+    "sunElevationDeg": 38,
+    "sunAzimuthDeg": -35,
+    "fogColor": "#bfe9f4",
+    "fogDensity": 0.0011,
+    "waterShallow": "#29ebd8",
+    "waterDeep": "#0c74d4",
+    "waterSpecular": "#f4ffff",
+    "hemisphereSky": "#8fd4ff",
+    "hemisphereGround": "#4fb8a8",
+    "directionalColor": "#fff1d6",
+    "directionalIntensity": 2.4,
+    "lanternGlow": "#ffd026"
+  },
+  "world_backdrop_plan": {
+    "archetype": "coastal_reef_bay",
+    "native_structure": "动态海湾水面作为基底，但360°天际线由不规则岛礁、岬角、礁石群、灯塔、双帆拱桥、风车工坊和远处非对称山体共同构成；不是齐平海面加等高环形远山。",
+    "horizon_break": "以起跑直道方向为0°：0°至60°布置双帆拱桥与两组错位岛礁；60°至130°布置红白灯塔岬角和低礁链；130°至220°布置风车工坊岛与高耸主岛；220°至300°布置港湾聚落岛和层叠岬角；300°至360°布置矮礁、帆船与远山。岛体之间保留大小不一的通海缺口，禁止等间距环形排列。",
+    "silhouette_layers": [
+      "近层120至260m：8至12座低矮礁岛与岬角，高度8至26m，带湿痕、泡沫环和少量植被。",
+      "中层300至600m：5至7座主要岛体，高度30至85m，轮廓分别采用圆顶、偏峰、阶梯岬角和双峰，避免复制同一山体。",
+      "远层700至1400m：4至6组极淡非对称山影，高度60至180m，使用海蓝空气透视融进天空，仅提供纵深。",
+      "叙事层：landmark_2双帆跨海拱桥、landmark_1红白灯塔岬角、landmark_3海心风车工坊分别形成三个方向明确的视觉锚点。"
+    ],
+    "landmark_targets": {
+      "landmark_1": "红白灯塔岬角，目标总高约58m，底座和附属建筑保持圆润低矮，灯室与红白条纹必须成为远距离识别点。",
+      "landmark_2": "双帆跨海拱桥，目标跨度约75m、帆尖高度约45m；白色桥拱与双帆置于开阔水面，不被聚落遮挡。",
+      "landmark_3": "海心风车工坊，目标总高约48m，风车叶片、圆形工坊和栈桥码头组成完整剪影。"
+    },
+    "water_and_depth": "水面高度固定为y=-1.6；使用多层动态波光、浅水至深水颜色渐变、浅滩焦散、礁石和木桩入水泡沫环。岛礁周围铺设不规则浅水色带，赛道中心与外海逐渐过渡到深蓝，禁止纯蓝死板平面。",
+    "skyline_rules": "全方向至少8座、建议10至12座高低错落岛礁；主岛高度、宽度和距离均不规则。海平线只在岛体缺口处短暂出现，任何连续无遮挡水平线不得超过约25°视角。"
+  },
+  "road_and_curb_style": {
+    "road_material": "暖蜜柚木卡通栈道，主色#d99b52，高光偏#f0bd78，板缝偏#a8652f；采用横向铺设的宽木板、错缝拼接和极低频柔和木纹，不画车道线、文字或污渍。PBR roughness约0.60、metalness 0，normalScale约0.28，仅表现圆润板缝和轻微木纹起伏；按世界尺寸铺设UV，建议一张贴图覆盖约2.4m×2.4m，U横跨路宽、V沿赛道弧长。所有外部场景贴图必须同时加载color与normal，优先加载roughness，禁止只使用裸颜色图。",
+    "curb_and_wall": "观景侧统一使用0.30至0.34m高的低矮圆角柚木趾轨，顶面为白色烤漆圆木压条，外侧配单根低垂奶油色航海绳；立柱仅在伸缩缝或桥墩位置成组出现，间距约5.25m，禁止白柱双横杆。起跑区和聚落侧可升至0.54至0.58m，采用珊瑚红与白色相间的圆角木桩、白色压顶和单根粗绳；红白方格只作为起跑线及门户几何贴花，不烘入主路面。隧道段使用0.72m高的白色钢肋底座与透明玻璃。",
+    "passage_tunnel": "在t=0.405至0.485设置约96m长的透海弧形玻璃观潮长廊，净空8.5m；每6m一道白色圆角钢肋，顶部为透明浅青玻璃拱，两侧玻璃连续但保留通透海景，入口与出口各用珊瑚红白相间的圆润门户环。t=0.38至0.405及0.485至0.51为开放式钢肋过渡段。内部以白色肋骨、少量暖黄导光条和海面反射焦散照明，不使用不透明混凝土隧道；出口应直接框出开阔海面与主地标，形成紧缩后豁然开朗的节奏。",
+    "backdrop_horizon": "允许海面延伸至远方，但必须由至少8座岛礁、岬角、礁石链、帆船和三大地标打断；岛体使用不对称轮廓和三层距离雾化。赛道下方只出现木桩、桥墩、浅滩礁石和动态水体，不铺设无纹理大地或沙滩底板。"
+  },
+  "texture_prompts": {
+    "tex_road": "参考art/master.png的暖蜜柚木栈道颜色与圆润卡通手办质感，绘制可无缝平铺的赛道主路面PBR底色贴图。严格90°正俯视、正交视角、无透视畸变、无光照阴影渐变；横向铺设的宽柚木板，板宽均匀但长度错缝，暖蜜色#d99b52、柔和蜜糖高光、细而低频的木纹、圆润深蜜色板缝，表面干净缎面，roughness视觉约0.6。画面平整纯净，无赛车、人物、护栏、车道线、文字、标志、水渍、钉子、垃圾、边缘或背景。Seamless tileable stylized honey teak boardwalk planks, strict top-down orthographic, clean satin PBR base color, soft low-frequency grain, rounded cartoon bevels, high saturation, no perspective, no markings, no objects, no text.",
+    "tex_wall": "参考art/master.png的航海栈道护栏与白色钢肋色彩，绘制可无缝平铺的护栏、门户底座和长廊腰线立面PBR底色贴图。严格正面平视、正交视角、无透视；白色烤漆圆角木板上部、珊瑚红#ff5d47与白色相间的宽饰带、少量暖蜜柚木收边，接缝简洁，圆润倒角，干净明亮，带极轻微海风使用痕迹但不破旧。适用于卡通海湾栈道，不出现欧式石砖、混凝土墙、砖石砌体、金属铆钉墙、文字、标志、人物或物件。Seamless tileable coastal boardwalk barrier texture, white-painted rounded timber boards with coral-red and white nautical stripe, honey teak trim, strict front orthographic view, clean stylized PBR base color, no perspective, no stone bricks, no text.",
+    "tex_ground": "参考art/master.png与art/aerial_40deg.png中的岛屿地表，绘制可无缝平铺的海湾岛礁平台PBR底色贴图。严格90°正俯视、正交视角、无透视；暖奶油色#f5dc9b的细腻砂质土壤与圆润小石块、少量柔和高饱和绿色苔草斑块，材质干净、卡通手办化、圆润低频起伏，适合岛屿顶部、岬角和聚落平台。无海水、浪花、贝壳堆、车辆、人物、建筑、文字或明显阴影。Seamless tileable stylized coastal island ground, warm cream sandy soil, sparse rounded moss and grass patches, small smooth pebbles, strict top-down orthographic, clean PBR base color, no water, no beach shoreline, no objects, no text.",
+    "sky_dome": "参考art/master.png的盛夏上午晴空与蓬松白云，绘制2:1宽幅、360°可无缝环绕的手绘卡通全景天空穹顶。天空从顶部明亮蔚蓝过渡到地平线浅青白，分布大朵圆润积云和少量薄云，云体洁白、云底带极浅海青与暖白受光，空气清透，无晚霞、无灰雾、无夜景。穹顶只包含天空和云层，不出现海面、岛屿、远山、道路、车辆、人物、建筑、帆船、太阳硬边、文字或水印。Wide equirectangular seamless sky dome, bright summer morning, saturated azure sky, fluffy rounded cumulus clouds, clean airy horizon haze, stylized 3D cartoon painting, no sunset, no foreground, no terrain, no sea, no landmarks, no text."
+  },
+  "asset_calibration": {
+    "karts": [
+      {
+        "id": "kart_body_1",
+        "observed_nose_feature": "车头为珊瑚粉圆润复古鼻锥，白色中央条纹、圆形头灯和镀铬横格栅；车尾有外露银色发动机结构与双红尾灯。橙发车手面向格栅方向并已握方向盘。",
+        "orientation_note": "四视图确认车头朝源模型+Z；侧视图车头在画面左侧。必须按该视觉结论对齐赛道切线，禁止使用box.max.x-center.x>=center.x-box.min.x之类包围盒半长判断方向。",
+        "target_length_m": 2.75,
+        "wheel_radius_m": 0.25,
+        "wheel_track_margin_m": 0.03,
+        "scaled_front_axle_z_m": 0.889,
+        "scaled_rear_axle_z_m": -0.596,
+        "recommended_wheel_center_half_track_m": 0.546,
+        "chassis_ground_clearance_note": "人车一体整模约按2.51倍统一缩放；车轮中心置于y=0.25，模型最低点抬高约0.10至0.12m。车轮外表面收在车身最宽轮廓内约0.03m并贴合两侧轮拱；车手已一体成型，禁止额外叠加driver模型。"
+      },
+      {
+        "id": "kart_body_2",
+        "observed_nose_feature": "车头为薄荷青圆润鼻锥，白色浪花徽记、黄色翼子板和横向进气格栅；车尾为黄色打孔发动机罩、尾翼及航海饰件。黄帽车手面向车头并已握方向盘。",
+        "orientation_note": "四视图确认车头朝源模型+Z；侧视图车头在画面左侧、黄色尾翼在右侧。禁止依据包围盒前后半长或中心偏移自动判定朝向。",
+        "target_length_m": 2.75,
+        "wheel_radius_m": 0.25,
+        "wheel_track_margin_m": 0.03,
+        "scaled_front_axle_z_m": 0.678,
+        "scaled_rear_axle_z_m": -0.807,
+        "recommended_wheel_center_half_track_m": 0.603,
+        "chassis_ground_clearance_note": "人车一体整模约按2.67倍统一缩放；车轮中心置于y=0.25，模型最低点抬高约0.11至0.13m。黄色轮拱处四轮应贴拱但不得穿出车身，车手模型不可重复添加。"
+      },
+      {
+        "id": "kart_body_3",
+        "observed_nose_feature": "车头为天蓝与白色圆润鼻锥，深色环形头灯、窄格栅和白色前唇；车尾有双圆柱涡轮装置、圆环尾灯及黄色保险杠。青发车手面向车头并已握方向盘。",
+        "orientation_note": "四视图确认车头朝源模型+Z；侧视图车头在画面左侧、双涡轮尾部在右侧。禁止使用包围盒X向半长比较判断车头。",
+        "target_length_m": 2.75,
+        "wheel_radius_m": 0.25,
+        "wheel_track_margin_m": 0.03,
+        "scaled_front_axle_z_m": 0.918,
+        "scaled_rear_axle_z_m": -0.567,
+        "recommended_wheel_center_half_track_m": 0.655,
+        "chassis_ground_clearance_note": "人车一体整模约按2.56倍统一缩放；车轮中心置于y=0.25，模型最低点抬高约0.10至0.12m。四轮应贴合宽大蓝色轮拱并保持外表面内收约0.03m，禁止额外叠人物。"
+      }
+    ],
+    "wheel_note": "wheel_1源模型直径沿X/Y、厚度沿Z，因此轮轴为源Z轴；装配到车身时必须绕Y轴旋转90°，不能直接假定轮轴为X。源包围盒在-Z方向伸出更多，优先将-Z解释为带轮毂细节的外侧：左轮绕Y旋转+90°、右轮绕Y旋转-90°，并在首次Lookdev截图确认轮毂朝外；若四视图显示外侧相反，则左右同时再翻转180°。目标半径统一0.25m，轮胎花纹方向应与滚动方向一致。"
+  },
+  "zone_layout": [
+    {
+      "t_range": [
+        0.0,
+        0.15
+      ],
+      "name": "起跑广场与双帆拱桥视线走廊",
+      "left_rule": "clustered_settlement",
+      "right_rule": "open_vista",
+      "landmarks": [
+        "起跑线使用红白方格几何贴花与圆润航海拱门，拱门本身不遮挡前方海景。",
+        "landmark_2双帆跨海拱桥置于起跑直道前方或右前方的开阔水面，完整桥拱和双帆从发车位即可辨认。",
+        "右侧32m内不放置建筑、高树、灯杆或高礁石，仅保留低护栏、木桩、泡沫和远处帆船。"
+      ],
+      "props_budget": "cluster_1半径28m内严格放置8栋建筑和16棵生态树，按1大+2中+3小成组，其余小型航海道具附着建筑；簇外不得溢出。分配6盏暖黄航海灯，只点缀拱门与簇边界。全段不设置连续路灯。",
+      "lighting_detail": "暖黄灯串只沿起跑拱门和聚落檐口出现，栈道边缘使用低亮度白色导光点；主视觉仍由上午日光和海面反光主导。"
+    },
+    {
+      "t_range": [
+        0.15,
+        0.38
+      ],
+      "name": "双侧敞海大留白与双帆拱桥掠影",
+      "left_rule": "open_vista",
+      "right_rule": "open_vista",
+      "landmarks": [
+        "landmark_2在t≈0.22至0.30形成正面或斜正面英雄掠影，桥体与赛道保持足够水面距离，不把桥墩或建筑压到路边。",
+        "中远景岛礁采用前低后高的错位布局，让双帆拱桥从岛体缺口中出现。"
+      ],
+      "props_budget": "本段32m内0建筑、0高树、0路灯；仅允许护栏、木桩和低于1.2m的零星湿礁。最多使用3个远处帆船或浮标天空道具，位置彼此不对称。",
+      "lighting_detail": "强化水面高光、流动焦散和木桩泡沫环，护栏顶面保持白色高光；不增加任何近距离人工灯。"
+    },
+    {
+      "t_range": [
+        0.38,
+        0.51
+      ],
+      "name": "透海玻璃观潮长廊",
+      "left_rule": "tunnel_wall",
+      "right_rule": "tunnel_wall",
+      "landmarks": [
+        "t=0.405设置珊瑚红白入口门户，t=0.485设置出口门户，中间约96m为连续弧形玻璃长廊。",
+        "出口正对开阔水面和下一区主地标，门户不得被树、建筑或灯杆遮挡。"
+      ],
+      "props_budget": "长廊内部0建筑、0树、0道路道具；钢肋每6m一组。仅在两个入口外侧各布置2盏成组航海灯，共4盏。",
+      "lighting_detail": "白色钢肋内嵌暖黄细导光条，玻璃使用浅青透明材质并接收海面焦散反光；入口阴影应柔和，出口迅速恢复高亮晴空。"
+    },
+    {
+      "t_range": [
+        0.51,
+        0.7
+      ],
+      "name": "码头聚落与海心风车工坊",
+      "left_rule": "open_vista",
+      "right_rule": "clustered_settlement",
+      "landmarks": [
+        "landmark_3海心风车工坊布置在左侧开阔水面或独立岛礁上，距赛道约40至70m，叶片和工坊完整露出。",
+        "右侧cluster_2不得遮挡左侧风车视线；聚落建筑高度向远离赛道方向递减或错位，不形成连续墙。"
+      ],
+      "props_budget": "cluster_2半径28m内严格放置8栋建筑和16棵生态树，按1大+2中+3小抱团；分配6盏航海灯点缀码头边界和建筑檐口。左侧32m内0建筑、0高树、0路灯，最多放低礁与1至2个远处浮标。",
+      "lighting_detail": "码头使用暖黄小灯串与珊瑚红遮阳篷形成局部色彩，风车工坊叶片缓慢旋转；左侧水面保持清透，不用灯光污染。"
+    },
+    {
+      "t_range": [
+        0.7,
+        1.0
+      ],
+      "name": "灯塔岬角英雄弯与终点冲刺",
+      "left_rule": "hero_focus",
+      "right_rule": "open_vista",
+      "side_overrides": [
+        "t=0.70至0.87：左侧为landmark_1英雄焦点，右侧为open_vista。",
+        "t=0.87至1.00：左侧继续open_vista，右侧切换为clustered_settlement并放置cluster_3。"
+      ],
+      "landmarks": [
+        "landmark_1红白灯塔岬角置于t≈0.74至0.84左侧约34至45m处，灯塔正脸和红白条纹不得被树、建筑或灯杆遮挡。",
+        "灯塔脚下只做低矮观景平台、白色矮桩和少量圆角礁石，保持仪式感而不堵塞赛道。",
+        "终点线使用红白方格贴花与简洁拱门，拱门后方仍能看到海面和岛礁天际线。"
+      ],
+      "props_budget": "t=0.70至0.87两侧32m内0建筑、0高树、0路灯；灯塔附属平台只放低矮道具。cluster_3半径28m内严格放置8栋建筑和16棵生态树，并在终点与簇边界分配8盏航海灯。全赛道建筑24栋、树48棵、灯24盏，严格服从本局硬上限；岩石总量不超过58，天空道具总量不超过6，禁止为满足通用数量建议突破scene_staging上限。",
+      "lighting_detail": "灯塔灯室使用暖黄常亮光但不过曝，岬角边缘以白色导光点强调弯道；终点拱门配置短灯串，赛道外侧仍以自然日光为主。"
+    }
+  ],
+  "greybox_cleanup_list": [
+    "彻底删除S02默认白柱双横杆护栏、每20m一根的路灯和等间距连续围栏。",
+    "彻底删除全圈for循环均匀插建筑、while随机撒树、沿赛道等距复制岩石或道具的灰盒逻辑。",
+    "彻底删除纯蓝无波纹平面水、无深浅渐变、无焦散、无泡沫环的占位海面。",
+    "彻底删除齐平海平线、等高环形远山、复制粘贴的圆锥山和默认灰色地平线。",
+    "彻底删除覆盖全岛的平铺沙地或无纹理大地；水域只保留动态水面、礁石浅滩、木桩和桥墩。",
+    "彻底删除欧式石砖矮墙、混凝土隧道盒、灰色路缘石和通用沥青道路。",
+    "彻底删除主路面中心线、默认白色车道虚线和烘入道路贴图的红白方格。",
+    "彻底删除无圆角的方盒建筑、方盒树、灰色占位岩、默认圆柱灯杆和所有未着色debug材质。",
+    "彻底删除观景侧32m内的建筑、高树、灯杆、高礁石及地标附属物；低矮木桩、泡沫和低于1.2m礁石除外。",
+    "彻底删除三处聚落簇半径外的溢出建筑和树木，簇与簇之间不得用建筑、树篱或灯列填满。",
+    "彻底删除不透明白色盒状隧道；改为约96m弧形玻璃、白色钢肋和红白门户组成的透海长廊。",
+    "彻底删除独立driver占位模型；kart_body_1至3的人车已一体成型，只装配四轮。",
+    "彻底删除依据包围盒半长、中心偏移或最大坐标自动判断车头的代码，统一按四视图确认的源+Z为车头。",
+    "彻底删除只加载color贴图的外部场景材质；道路、墙面、地表必须同时具有color与normal，并优先配roughness。",
+    "彻底删除灰暗体积雾、晚霞天空、默认灰色雾和过曝泛白；使用清透海蓝空气透视与盛夏上午晴空。"
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "track_id": "track_1",
+  "name": "晴湾栈道环线",
+  "archetype_id": "ocean_boardwalk_archipelago",
+  "archetype_name": "V10 · 海上栈道群岛环线（亲海木栈道+跨湾拱桥立交+双灯塔岬角）",
+  "modifiers": {
+    "mirror_x": false,
+    "reverse": false,
+    "rotate_deg": 0.0,
+    "elevation_scale": 1.0,
+    "aspect_x": 1.02,
+    "aspect_z": 1.0
+  },
+  "track_control_points": [
+    [
+      -36.7,
+      1.8,
+      114.0,
+      7.39,
+      "pier_boardwalk_start"
+    ],
+    [
+      36.7,
+      1.8,
+      114.0,
+      7.39,
+      "pier_boardwalk_start"
+    ],
+    [
+      104.0,
+      2.0,
+      100.0,
+      7.17,
+      "east_marina_sweeper"
+    ],
+    [
+      146.9,
+      3.2,
+      52.0,
+      6.32,
+      "reef_boardwalk_e"
+    ],
+    [
+      140.8,
+      7.5,
+      -10.0,
+      6.12,
+      "bay_bridge_climb"
+    ],
+    [
+      87.7,
+      12.6,
+      -34.0,
+      6.12,
+      "sea_arch_overpass"
+    ],
+    [
+      24.5,
+      11.4,
+      -64.0,
+      6.12,
+      "north_cape_approach"
+    ],
+    [
+      -34.7,
+      8.8,
+      -112.0,
+      6.32,
+      "lighthouse_headland"
+    ],
+    [
+      -100.0,
+      6.2,
+      -108.0,
+      5.83,
+      "west_cliff_boardwalk"
+    ],
+    [
+      -146.9,
+      3.0,
+      -62.0,
+      5.83,
+      "outer_atoll_sweeper"
+    ],
+    [
+      -140.8,
+      1.6,
+      -4.0,
+      6.02,
+      "lagoon_causeway_w"
+    ],
+    [
+      -79.6,
+      1.4,
+      -18.0,
+      6.66,
+      "underpass_approach_w"
+    ],
+    [
+      -18.4,
+      1.2,
+      -36.0,
+      6.66,
+      "sea_arch_underpass"
+    ],
+    [
+      44.9,
+      1.6,
+      -2.0,
+      6.45,
+      "inner_lagoon_deck"
+    ],
+    [
+      83.6,
+      2.8,
+      44.0,
+      6.7,
+      "coral_spit_turn"
+    ],
+    [
+      30.6,
+      2.2,
+      72.0,
+      6.7,
+      "floating_wharf_e"
+    ],
+    [
+      -36.7,
+      1.8,
+      62.0,
+      6.7,
+      "floating_wharf_w"
+    ],
+    [
+      -106.1,
+      2.6,
+      48.0,
+      6.7,
+      "west_pier_promenade"
+    ],
+    [
+      -136.7,
+      2.2,
+      92.0,
+      7.04,
+      "harbor_hairpin"
+    ],
+    [
+      -89.8,
+      1.8,
+      112.0,
+      7.26,
+      "final_boardwalk_join"
+    ]
+  ],
+  "shortcuts": [],
+  "split_forks": [
+    {
+      "id": "fork_1",
+      "name": "双线分叉外环道",
+      "from_cp": 7,
+      "to_cp": 10,
+      "side": "left",
+      "waypoints": [
+        [
+          -106.7,
+          6.2,
+          -123.1
+        ],
+        [
+          -162.3,
+          3.0,
+          -68.0
+        ]
+      ],
+      "halfWidth": 4.6,
+      "style": "split_merge_fork"
+    }
+  ],
+  "start_and_garage": {
+    "start_arch_cp": 0,
+    "start_arch_desc": "双柱主题弧顶起跑拱门，位于开阔起跑直道中央",
+    "garage_spot": "紧邻起跑直道观景台，车头右前 35° 平视，背后清晰露出起跑拱门、高架山地与蓝天"
+  },
+  "landmarks": [
+    {
+      "id": "landmark_1",
+      "name": "红白螺旋灯塔岬角堡",
+      "x": -36.7,
+      "z": -150.0,
+      "height_m": 34.0,
+      "blockout_parts": "位于岬角弯内侧的圆润大型灯塔，红白螺旋条纹塔身、象牙白观景环台、珊瑚红圆顶和黄色旋转灯室；底部连接圆润砂岩岬角堡、拱形门窗和小型码头。"
+    },
+    {
+      "id": "landmark_2",
+      "name": "双帆跨海拱桥",
+      "x": 183.6,
+      "z": 10.0,
+      "height_m": 26.0,
+      "blockout_parts": "横跨海湾的白色海洋风帆斜拉拱桥，两座帆形桥塔一高一低，弧形主梁配合白色钢索和珊瑚红节点；桥面两侧设置通透低矮导轨，桥下可通行卡通帆船。"
+    },
+    {
+      "id": "landmark_3",
+      "name": "海心风车水轮浮台工坊",
+      "x": -183.6,
+      "z": 16.0,
+      "height_m": 26.0,
+      "blockout_parts": "架设在浮台上的童趣机械工坊，包含巨型彩色风车、缓慢旋转的木质水轮、圆润吊臂、船坞滑轨和珊瑚红屋顶；风车叶片为象牙白与海青相间。"
+    }
+  ],
+  "environment_zones": {
+    "water_areas": [
+      {
+        "x": 0.0,
+        "z": -10.0,
+        "radius_x": 193.8,
+        "radius_z": 160.0,
+        "y": -1.6
+      },
+      {
+        "x": 40.8,
+        "z": -90.0,
+        "radius_x": 71.4,
+        "radius_z": 48.0,
+        "y": -1.6
+      },
+      {
+        "x": -63.2,
+        "z": 24.0,
+        "radius_x": 55.1,
+        "radius_z": 36.0,
+        "y": -1.6
+      }
+    ],
+    "village_clusters": [
+      {
+        "x": 87.7,
+        "z": 86.0,
+        "count": 5
+      },
+      {
+        "x": -79.6,
+        "z": -72.0,
+        "count": 5
+      }
+    ]
+  },
+  "palette_from_master": {
+    "sky_top": "#34a8ff",
+    "sky_horizon": "#d6f2ff",
+    "road_main": "#d99b52",
+    "road_bridge": "#ff5d47",
+    "road_stone": "#8b8d94",
+    "curb_a": "#ff5d47",
+    "curb_b": "#ffffff",
+    "terrain_low": "#f5dc9b",
+    "terrain_high": "#5cc46b",
+    "water": "#18d8d0",
+    "accent": "#ffd026"
+  },
+  "_geometry_audit": {
+    "passed": true,
+    "issues": [],
+    "metrics": {
+      "cp_count": 20,
+      "total_length_m": 1300.4,
+      "elevation_span_m": 11.6,
+      "max_slope_deg": 6.3,
+      "min_cp_angle_deg": 77.8,
+      "overpass_crossings": 0,
+      "min_crossing_clearance_m": null,
+      "landmark_clearances_m": {
+        "landmark_1": 29.9,
+        "landmark_2": 28.6,
+        "landmark_3": 39.7
+      },
+      "shortcut_count": 0,
+      "shortcut_collisions": 0
+    }
+  },
+  "_cartridge_locked": true
+}

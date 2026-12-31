@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>碧海栈道狂飙</title>
+<link rel="stylesheet" href="./art/ui_tokens.css">
+<link rel="stylesheet" href="./style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.module.js",
+    "three/addons/": "./vendor/addons/"
+  }
+}
+</script>
+<script type="text/plain">{"imports":{"three":"./vendor/three.module.js","three/addons/"./vendor/addons/"}}</script>
+</head>
+<body data-phase="loading">
+<canvas id="game"></canvas>
+
+<div id="loading">
+  <img class="loading-logo" src="./art/ui_logo.png" alt="碧海栈道狂飙">
+  <div class="loading-wave"><span></span><span></span><span></span></div>
+  <p id="loading-text">正在铺设晴湾木栈道…</p>
+</div>
+
+<div id="menu" hidden>
+  <div class="ui-asset-preload" aria-hidden="true">
+    <img src="./art/ui_pair_1.png" alt=""><img src="./art/ui_pair_2.png" alt=""><img src="./art/ui_pair_3.png" alt="">
+    <img src="./art/ui_thumb_pair_1.png" alt=""><img src="./art/ui_thumb_pair_2.png" alt=""><img src="./art/ui_thumb_pair_3.png" alt="">
+    <img src="./art/ui_thumb_track_1.png" alt=""><img src="./art/ui_thumb_track_2.png" alt=""><img src="./art/ui_thumb_track_3.png" alt=""><img src="./art/ui_thumb_track_4.png" alt="">
+  </div>
+  <img class="menu-logo" src="./art/ui_logo.png" alt="碧海栈道狂飙">
+  <nav class="track-strip" id="track-strip" aria-label="赛道选择"></nav>
+  <div class="tools" aria-label="工具栏">
+    <button class="tool" data-action="ftue-open" title="剧情与新手引导" aria-label="剧情与新手引导"><svg viewBox="0 0 24 24"><path d="M5 4.5c2.6-.8 4.8-.4 7 .9 2.2-1.3 4.4-1.7 7-.9v14c-2.6-.8-4.8-.4-7 .9-2.2-1.3-4.4-1.7-7-.9zM12 5.4v14"/></svg></button>
+    <button class="tool" data-action="mute" title="声音开关" aria-label="声音开关"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h4l5 4v-13l-5 4zM16 9c1.4 1.6 1.4 4.4 0 6M18.6 6.5c2.9 3 2.9 8 0 11"/></svg></button>
+    <button class="tool" data-action="weather" title="切换天气" aria-label="切换天气"><svg viewBox="0 0 24 24"><circle cx="9" cy="9" r="3.2"/><path d="M9 2.8v2M9 13.2v2M2.8 9h2M13.2 9h2M4.6 4.6l1.4 1.4M12 12l1.4 1.4M7 17.5h10.5a3.5 3.5 0 0 0 .4-7 5 5 0 0 0-9.5 1.4A2.8 2.8 0 0 0 7 17.5z"/></svg></button>
+    <button class="tool" data-action="cruise" title="自动巡游赏车" aria-label="自动巡游赏车"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14.4-4.8M20 12a8 8 0 0 1-14.4 4.8M18.4 3.8v3.4H15M5.6 20.2v-3.4H9"/></svg></button>
+    <button class="tool" data-action="reset-camera" title="重置镜头" aria-label="重置镜头"><svg viewBox="0 0 24 24"><path d="M5 8h3l1.4-2h5.2L16 8h3v10H5z"/><circle cx="12" cy="13" r="3.2"/></svg></button>
+  </div>
+
+  <section class="podium-dock">
+    <div class="combo-dock" id="combo-dock"></div>
+    <div class="launch-dock">
+      <div class="difficulty" id="difficulty"></div>
+      <button class="ui-btn ui-primary" data-action="start"><span>开始比赛</span></button>
+    </div>
+    <div class="dock-side">
+      <p class="menu-tip">拖动画面 360° 赏车</p>
+      <p class="menu-tip">腾空按 <kbd>F</kbd> / <kbd>SPACE</kbd> 炫技</p>
+    </div>
+  </section>
+</div>
+
+<div id="hud" hidden>
+  <div class="race-top">
+    <div class="pos"><b id="hud-pos">1</b><span>/ <i id="hud-total">3</i></span></div>
+    <div class="lap"><small>圈数</small><b id="hud-lap">1 / 3</b></div>
+    <div class="timer"><small>计时</small><b id="hud-time">0:00.00</b></div>
+    <div class="best"><small>最佳圈</small><b id="hud-best">--</b></div>
+  </div>
+  <div class="hud-right">
+    <div class="tactics">
+      <div class="slot item"><span class="slot-icon"><b>◆</b></span><div><small>道具</small><b id="hud-item">空</b></div><span class="key">E</span></div>
+      <div class="slot shield"><span class="slot-icon"><b>◉</b></span><div><small>护盾</small><b id="hud-shield">就绪</b><em><i id="hud-shield-bar"></i></em></div><span class="key">Q</span></div>
+      <div class="slot skill"><span class="slot-icon"><b>✦</b></span><div><small>车手技能</small><b id="hud-skill">就绪</b><em><i id="hud-skill-bar"></i></em></div><span class="key">X</span></div>
+    </div>
+    <div id="hud-rankings" aria-label="实时排名"></div>
+  </div>
+  <div class="minimap"><canvas id="minimap" width="220" height="220"></canvas><span>晴湾栈道环线</span></div>
+  <div class="speedo">
+    <div class="od-badge" id="hud-od"><small>OVERDRIVE</small><b>Lv.0</b><em><i id="hud-od-bar"></i></em></div>
+    <div class="gauge">
+      <svg viewBox="0 0 220 220" aria-hidden="true"><path class="arc-track" pathLength="100" d="M38 170 A92 92 0 1 1 182 170"/><path class="arc-value" id="hud-speed-arc" pathLength="100" d="M38 170 A92 92 0 1 1 182 170"/></svg>
+      <img src="./art/ui_gauge_frame.png" alt="">
+      <div class="speed-main"><b id="hud-speed">0</b><span>km/h</span></div>
+    </div>
+    <div class="nitro"><img src="./art/ui_nitro_icon.png" alt=""><small>氮气</small><div class="nitro-cells"><i></i><i></i><i></i></div><span id="hud-nitro-tip">漂移集气</span></div>
+    <div class="drift"><small>漂移火候</small><em><i id="hud-drift"></i></em></div>
+  </div>
+  <div id="banner"></div>
+  <div id="wrong-way">⚠ 逆行！请立即掉头</div>
+  <div id="air-hint">按 <kbd>SPACE</kbd> 炫技!</div>
+  <div id="tutorial"></div>
+  <div class="keys">W/↑ 油门 · A/D 转向 · Shift 漂移 · Space 氮气/空中炫技 · F 特技 · E 道具 · Q 护盾 · X 技能 · Esc 暂停</div>
+  <div id="countdown"></div>
+  <div id="overhead-ranks"></div>
+</div>
+
+<div id="pause-overlay" hidden>
+  <div class="pause-bar">
+    <div class="pause-title"><img src="./art/ui_rank_badge.png" alt=""><div><small>比赛暂停</small><b>喝口椰汁，随时回来</b></div></div>
+    <div class="pause-telemetry"><span><small>圈数</small><b id="pause-lap">1 / 3</b></span><span><small>名次</small><b id="pause-pos">1 / 3</b></span><span><small>计时</small><b id="pause-time">0:00.00</b></span></div>
+    <div class="pause-actions">
+      <button class="ui-btn ui-secondary" data-action="restart"><span>重新开始</span></button>
+      <button class="ui-btn ui-secondary" data-action="menu"><span>返回车库</span></button>
+      <button class="ui-btn ui-primary" data-action="resume"><span>继续比赛</span></button>
+    </div>
+  </div>
+</div>
+
+<div id="finish" hidden>
+  <div class="finish-card">
+    <img class="finish-crest" src="./art/ui_header_crest.png" alt="">
+    <small>晴湾栈道环线 · 3 圈</small>
+    <h2 id="finish-title">第 1 名</h2>
+    <div class="finish-stats"><div><small>总用时</small><b id="finish-time">0:00.00</b></div><div><small>最佳圈</small><b id="finish-best">--</b></div><div><small>特技着陆</small><b id="finish-stunts">0</b></div><div><small>穿门</small><b id="finish-gates">0</b></div><div><small>最高超频</small><b id="finish-od">Lv.0</b></div><div><small>极速收益</small><b id="finish-bonus">+0%</b></div></div>
+    <div id="finish-rankings"></div>
+    <div class="finish-actions"><button class="ui-btn ui-secondary" data-action="promote" id="promote-btn"><span>晋级下一难度</span></button><button class="ui-btn ui-secondary" data-action="restart"><span>再来一局</span></button><button class="ui-btn ui-secondary" data-action="menu"><span>返回车库</span></button></div>
+  </div>
+</div>
+
+<div id="ftue-modal" hidden>
+  <div class="ftue-card">
+    <img class="ftue-crest" src="./art/ui_header_crest.png" alt="">
+    <button class="ui-btn ui-secondary ftue-close" data-action="ftue-close"><span>跳过</span></button>
+    <div id="ftue-body"></div>
+    <div class="ftue-actions"><button class="ui-btn ui-secondary" data-action="ftue-prev" id="ftue-prev"><span>上一步</span></button><button class="ui-btn ui-primary" data-action="ftue-next" id="ftue-next"><span>下一步</span></button></div>
+  </div>
+</div>
+<div id="toast" hidden></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
